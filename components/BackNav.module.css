@@ -1,0 +1,23 @@
+.nav {
+  margin-bottom: var(--gap-4x);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--gap);
+  text-decoration: none;
+  color: var(--gray8);
+  font-size: 14px;
+  transition: color 0.15s ease;
+}
+
+.link:hover {
+  color: var(--fg);
+}
+
+.link em {
+  font-family: var(--font-serif);
+  font-size: 14px;
+  color: inherit;
+}
