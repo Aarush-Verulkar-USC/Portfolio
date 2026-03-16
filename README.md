@@ -1,4 +1,4 @@
-# aarushverulkar.com
+# aarushverulkar.dev
 
 Personal portfolio website built with [Next.js](https://nextjs.org), CSS Modules, and TypeScript.
 
